@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta - Periodo 2</title>
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        .contenedor-encuesta {
+            max-width: 500px;
+            margin: 80px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+            font-family: Arial, sans-serif;
+        }
+        .contenedor-encuesta h2 {
+            color: #333;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .opcion-voto {
+            display: block;
+            margin: 12px 0;
+            padding: 10px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .opcion-voto:hover {
+            background-color: #f0f7ff; /* Color de fondo un poco diferente para variar */
+        }
+        .opcion-voto input {
+            margin-right: 15px;
+        }
+        .boton-enviar {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background-color: #A57CBA; 
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 20px;
+            font-size: 16px;
+        }
+        .boton-enviar:hover {
+            background-color: #8e62a3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor-encuesta">
+        <h2>Encuesta - Periodo 2</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 20px;">Selecciona tu grado o grupo:</p>
+        
+        <form action="#" method="POST">
+            <label class="opcion-voto"><input type="radio" name="grado" value="601" required> 601</label>
+            <label class="opcion-voto"><input type="radio" name="grado" value="602"> 602</label>
+            <label class="opcion-voto"><input type="radio" name="grado" value="701"> 701</label>
+            <label class="opcion-voto"><input type="radio" name="grado" value="702"> 702</label>
+            <label class="opcion-voto"><input type="radio" name="grado" value="8"> 8</label>
+            <label class="opcion-voto"><input type="radio" name="grado" value="901"> 901</label>
+            <label class="opcion-voto"><input type="radio" name="grado" value="902"> 902</label>
+            <label class="opcion-voto"><input type="radio" name="grado" value="10"> 10</label>
+            <label class="opcion-voto"><input type="radio" name="grado" value="11"> 11</label>
+
+            <button type="submit" class="boton-enviar">Enviar opinión</button>
+        </form>
+    </div>
+
+</body>
+</html>
